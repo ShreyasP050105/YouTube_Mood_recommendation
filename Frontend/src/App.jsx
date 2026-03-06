@@ -6,7 +6,7 @@ function App() {
   const [videos,setVideo]=useState([]);
 
   const  getVideo=async()=>{
-    const response=await axios.post("http://localhost:5000/mood",{text:text});
+    const response=await axios.post("https://youtube-mood-recommendation.onrender.com/mood",{text:text});
     setVideo(response.data);
   };
   return(
