@@ -1,0 +1,55 @@
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.App h1 {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+.App input {
+  padding: 0.5rem;
+  width: 60%;
+  max-width: 400px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 0.5rem;
+}
+
+.App button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.App button:hover {
+  background-color: #357ab8;
+}
+
+.video {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.video iframe {
+  flex: 1 1 45%;
+  min-width: 300px;
+  height: 260px;
+  border: none;
+}
+
+@media (min-width: 768px) {
+  .video iframe {
+    height: 360px;
+  }
+}
